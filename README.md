@@ -1,34 +1,45 @@
-# Emmanuel C. Ogugua
+# Hi, I'm Emmanuel 👋
 
-I build practical software and systems that compound into durable businesses. My work blends full‑stack engineering with founder execution. I care about clarity, reliability, and shipping products that people actually use.
+I'm an IT support, project coordination and business operations professional based in Enugu, Nigeria. I'm the Co-Founder & Executive Director of **CEO Transnational Resources Limited (CEOTR Limited)**, where I work on ICT services, IT support, websites and project coordination. I also founded **PoshPOULE Farms Ltd**, a poultry and agribusiness.
 
-## Current Focus
-I’m building the EmmanuelOS ecosystem — a modular personal digital OS that connects a growing portfolio of applications across work, finance, operations, and growth. It’s an applied innovation journey: ship, learn, refine, compound.
+I'm looking for remote roles in **IT support, business operations, project coordination or administration**. I'm open to full-time, contract or freelance work and can work US, UK and EU hours.
 
-## Featured Work
-- Emmdra Empire — Lifestyle and commerce platform
-  - Live: https://emmdra-empire.vercel.app/
-- EmmanuelOS — Application portfolio dashboard
-  - Repo: https://github.com/e-ogugua/emmanuelos
-  - Live: https://emmanuelos.vercel.app/
-- PoshPOULE Farms Ltd — Agri ERP and e‑commerce suite
-  - Repo: https://github.com/e-ogugua/PoshPOULE-Farms-suite
-  - Live: https://poshpoule-farms.vercel.app
-- Zereths — Cake design and marketplace platform
-  - Live: https://zereth-cakes-hub.vercel.app/
-- CEOTR Ltd — Business management and contracting suite
-  - Live: https://ceotr-ltd-erp-suite.vercel.app/
+## What I do
 
-## Technical Craft
-TypeScript. React. Next.js. Node.js. Prisma. PostgreSQL. Tailwind. Vercel. Playwright. Vitest/Jest. I value straightforward architectures, dependable deployments, and maintainable code.
+- **IT & technical support:** Windows and macOS setup, software installation and configuration, internet, Wi-Fi and basic network troubleshooting, and remote help for users.
+- **Project coordination & operations:** Planning projects, breaking down tasks, tracking deadlines, coordinating workers and contractors, budgets, procurement and stock records.
+- **Websites & digital records:** Building and updating websites with HTML, CSS and basic JavaScript, with help from AI coding tools. Also digital record-keeping for inventory, sales and admin.
+- **Documentation & communication:** Project reports, professional emails, gathering requirements from clients and writing up research clearly.
 
-## Entrepreneurship & Vision
-1k Apps Journey — an execution path to build and productize a portfolio of focused tools, stitched together by EmmanuelOS. Less noise, more utility. Consistent improvement.
+## Featured projects
 
-## Links & Contact
-- Portfolio: https://ceodev.vercel.app
-- GitHub: https://github.com/e-ogugua
-- Email: emmachuka@gmail.com
-- LinkedIn: https://www.linkedin.com/in/emmanuelogugua/
-- X (twitter): https://x.com/emmachuka
+These are web apps I built and worked on myself, combining my own HTML, CSS and JavaScript with AI-assisted coding tools.
 
+| Project | What it is | Live |
+|---|---|---|
+| [ceodev-portfolio](https://github.com/e-ogugua/ceodev-portfolio) | My personal portfolio website | [ceodev.vercel.app](https://ceodev.vercel.app) |
+| [ceotr-erp](https://github.com/e-ogugua/ceotr-erp) | Business website and management suite for CEOTR Limited | [ceotr-ltd-erp-suite.vercel.app](https://ceotr-ltd-erp-suite.vercel.app) |
+| [poshpoule-erp](https://github.com/e-ogugua/poshpoule-erp) | Farm operations and e-commerce app for PoshPOULE Farms | [poshpoule-farms.vercel.app](https://poshpoule-farms.vercel.app) |
+| [farmtrack-app](https://github.com/e-ogugua/farmtrack-app) | Farm activity, labour, expense and sales tracker | [farm-track-gamma.vercel.app](https://farm-track-gamma.vercel.app) |
+| [emmanuelos](https://github.com/e-ogugua/emmanuelos) | Dashboard that brings my web projects together in one place | [emmanuelos.vercel.app](https://emmanuelos.vercel.app) |
+| [workflow-hub](https://github.com/e-ogugua/workflow-hub) | Directory of AI tools with search, filters and side-by-side comparison | [workflow-hub-psi.vercel.app](https://workflow-hub-psi.vercel.app) |
+
+## Tools I use
+
+- **Systems:** Windows 10/11, macOS, Ubuntu Linux
+- **Web:** HTML, CSS, basic JavaScript, Visual Studio Code, Git and GitHub, cPanel
+- **Data:** basic SQL and MySQL, Microsoft Access
+- **Office:** Microsoft Office, Google Docs
+- **AI tools:** ChatGPT, Claude and Gemini, for research, problem-solving and coding help
+
+## Education & learning
+
+- B.Tech, Information Management Technology, Federal University of Technology Owerri (FUTO), 2010
+- Diploma in Computer Operations, Federal Polytechnic Bida, 2013
+- CS50 (Harvard Online) and the freeCodeCamp curriculum, self-paced, 2024–2025
+
+## Get in touch
+
+- 🌐 Portfolio: [ceodev.vercel.app](https://ceodev.vercel.app)
+- 💼 LinkedIn: [linkedin.com/in/emmanuelogugua](https://www.linkedin.com/in/emmanuelogugua)
+- ✉️ Email: [e.ogugua.dev@gmail.com](mailto:e.ogugua.dev@gmail.com)
