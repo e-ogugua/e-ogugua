@@ -1,6 +1,6 @@
 # Hi, I'm Emmanuel 👋
 
-I'm an IT support, project coordination and business operations professional based in Enugu, Nigeria. I'm the Co-Founder & Executive Director of **CEO Transnational Resources Limited (CEOTR Limited)**, where I work on ICT services, IT support, websites and project coordination. I also founded **PoshPOULE Farms Ltd**, a poultry and agribusiness.
+I'm an IT support, project coordination and business operations professional based in Abuja, Nigeria. My two businesses are based in Enugu. I'm the Co-Founder & Executive Director of **CEO Transnational Resources Limited (CEOTR Limited)**, where I work on ICT services, IT support, websites and project coordination. I also founded **PoshPOULE Farms Ltd** (2015), a poultry and agribusiness. I have been with CEOTR since 2016.
 
 I'm looking for remote roles in **IT support, business operations, project coordination or administration**. I'm open to full-time, contract or freelance work and can work US, UK and EU hours.
 
@@ -23,6 +23,16 @@ These are web apps I built and worked on myself, combining my own HTML, CSS and 
 | [farmtrack-app](https://github.com/e-ogugua/farmtrack-app) | Farm activity, labour, expense and sales tracker | [farm-track-gamma.vercel.app](https://farm-track-gamma.vercel.app) |
 | [emmanuelos](https://github.com/e-ogugua/emmanuelos) | Dashboard that brings my web projects together in one place | [emmanuelos.vercel.app](https://emmanuelos.vercel.app) |
 | [workflow-hub](https://github.com/e-ogugua/workflow-hub) | Directory of AI tools with search, filters and side-by-side comparison | [workflow-hub-psi.vercel.app](https://workflow-hub-psi.vercel.app) |
+| [zereth-cakesAndFoods-hub](https://github.com/e-ogugua/zereth-cakesAndFoods-hub) | Ordering website for Zereth Foods, a bakery in Enugu | [zereth-cakes-hub.vercel.app](https://zereth-cakes-hub.vercel.app) |
+
+## What I can set up for a small business
+
+Each of these is something I already run for my own businesses, so you can see a working example before we start:
+
+- **A business website** that loads fast on phones and shows up in search: see the PoshPOULE, Zereth Foods and CEOTR sites above.
+- **Simple business tools** for orders, stock, sales and expenses: see poshpoule-erp and farmtrack-app.
+- **IT support** for small offices: device setup, software, Wi-Fi and everyday troubleshooting, on-site or remote.
+- **AI assistants and automations** for routine work such as enquiries, follow-ups and reports. I'm building my own showcase for this now.
 
 ## Tools I use
 
@@ -42,4 +52,4 @@ These are web apps I built and worked on myself, combining my own HTML, CSS and 
 
 - 🌐 Portfolio: [ceodev.vercel.app](https://ceodev.vercel.app)
 - 💼 LinkedIn: [linkedin.com/in/emmanuelogugua](https://www.linkedin.com/in/emmanuelogugua)
-- ✉️ Email: [e.ogugua.dev@gmail.com](mailto:e.ogugua.dev@gmail.com)
+- ✉️ Email: [e.ogugua.dev@gmail.com](mailto:e.ogugua.dev@gmail.com) or [emmachuka@gmail.com](mailto:emmachuka@gmail.com)
